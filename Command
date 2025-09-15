@@ -1,0 +1,8 @@
+Auto server start command
+
+npm install -g pm2
+ 
+pm2 start <filename> --name<alias name>
+ 
+pm2 save
+ 
